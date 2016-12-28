@@ -1,2 +1,2 @@
-Home
-Homepage
+## Home
+## Homepage
