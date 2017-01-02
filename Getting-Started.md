@@ -108,10 +108,17 @@ Add the following on the editor that appears
 Based on where your rake executable is please add it. If u use rvm , it should be similar to 
 */01 * * * * cd /Users/danielsampetethiyagu/github/danielsampete.github.io && /Users/danielsampetethiyagu/.rvm/wrappers/ruby-2.3.3@global/rake wikiupdate >> /Users/danielsampetethiyagu/github/logfile 2>&1 ; date >> /Users/danielsampetethiyagu/github/logfile
 
-The above works well on Linux machines, but was facing some difficulties with Mac OS.
+The above works well on Linux machines(checked on Fedora), but was facing some difficulties with Mac OS.
 
 rake wikiupdate takes care of updating the repository by pulling the updated files from the submodule and then adding the files from pulled directory into the collections directory and adding the frontmatter yaml variables to the new files
 
+
+If you manually want to publish to github wiki pages
+please run the following
+
+```
+rake wikiupdate
+```
 
 
 Note: We could also do an ordering by just having a next pointer to the ID for both primary and secondary levels so that we only need to update 2 files at a maximum when we need to insert it.
