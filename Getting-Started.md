@@ -17,7 +17,7 @@ git submodule add https://github.com/danielsamfdo/testwiki.wiki.git _test_wiki &
 
 Step 2:
 Initial Configuration
-Add the following to _config.yml. You need to add all the markdown files from your github wiki as a collection. So initially we need to create a directory that is specific to that collection of documents you want to display in your website. Here testwikicollection is the name of a collection of documents. You can update it. Make sure you update it in both the places (type and the one below collections). We have added here the path of the submodule initialized in step1(_test_wiki) and so the path is test_wiki.
+Add the following to _config.yml. We need to add all the markdown files from your github wiki as a collection. So initially we need to create a directory that is specific to that collection of documents you want to display in your website. Here testwikicollection is the name of a collection of documents. You can update the name of the collection. Make sure you update it in both the places (type and the one below collections). We have added here the path of the submodule initialized in step1(_test_wiki) and so the path is test_wiki.
 
 ```
 collections:
@@ -51,7 +51,7 @@ rake add_front_matter
 ```
 
 But please note that the following should be present in the markdown files
-For a single level You need to add header 1 and ordering is the primary ordering of the first levels of the hierarchy
+For a single level You need to add header 1 and ordering which is the primary ordering of the first levels of the hierarchy
 
 ```
 [comment]: # "title: Requisities"
@@ -61,7 +61,7 @@ For a single level You need to add header 1 and ordering is the primary ordering
 
 For the second level You need to add header 1 for giving the heading name to all the elements in the second level and add this as a comment to your first element of the second level. Ordering is the primary ordering of the first levels of the hierarchy. 
 
-Here name denotes the first level heading to give to the parent level if this is the first element in the second level, which can be determined based on secondary_ordering. If header is 0, then this is not the first element in the secondary level and the heading will be based on the title that you give.
+Here name denotes the first level heading to give to the parent level if this is the first element in the second level, which can be determined based on secondary_ordering.
 
 ```
 [comment]: # "title: CORE TESTING PAGE"
@@ -69,6 +69,15 @@ Here name denotes the first level heading to give to the parent level if this is
 [comment]: # "header: 1"
 [comment]: # "name: Testing Started" 
 [comment]: # "secondary_ordering: 1"
+```
+
+ If header is 0, and this is not the first element in the secondary level and the heading will be based on the title that you give and an example of the comments in the markdown file is as follows.
+
+```
+[comment]: # "title: Overview"
+[comment]: # "ordering: 20"
+[comment]: # "header: 0"
+[comment]: # "secondary_ordering: 30"
 ```
 
 
@@ -85,6 +94,7 @@ Step 7:
 jekyll serve
 ```
 
+You should see the server running on localhost:4000, You can view your site here.
 
 Step 8:
 
