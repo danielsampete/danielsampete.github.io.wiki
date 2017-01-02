@@ -73,6 +73,8 @@ Check the following in the file _layouts/documentation.html
 ```
 
 Step 7:
-jekyll serve
 
+```
+jekyll serve
+```
 
