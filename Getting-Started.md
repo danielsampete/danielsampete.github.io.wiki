@@ -1,3 +1,6 @@
+REQUIREMENTS:
+rvm, jekyll bundler
+
 Step 1:
 ```
 git submodule add https://github.com/danielsamfdo/testwiki.wiki.git _test_wiki && git submodule init && git submodule update
@@ -62,4 +65,8 @@ Check the following in the file _layouts/documentation.html
 ```
 {% assign items_grouped = site.testwikicollection | sort: 'primary_order' | group_by: 'primary_order' %}
 ```
+
+Step 7:
+jekyll serve
+
 
