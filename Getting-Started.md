@@ -4,6 +4,7 @@ Step 0:
 
 ```
 git clone https://github.com/danielsampete/danielsampete.github.io
+cd danielsampete.github.io
 ```
 
 Step 1:
