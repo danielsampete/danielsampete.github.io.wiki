@@ -17,7 +17,7 @@ git submodule add https://github.com/danielsamfdo/testwiki.wiki.git _test_wiki &
 
 Step 2:
 Initial Configuration
-Add the following to _config.yml. You need to add all the markdown files from your github wiki as a collection. So initially we need to create a directory that is specific to that collection of documents you want to display in your website. Here testwikicollection is the name of a collection of documents. You can update it. Make sure you update it in both the places (type and the one below collections)
+Add the following to _config.yml. You need to add all the markdown files from your github wiki as a collection. So initially we need to create a directory that is specific to that collection of documents you want to display in your website. Here testwikicollection is the name of a collection of documents. You can update it. Make sure you update it in both the places (type and the one below collections). We have added here the path of the submodule initialized in step1(_test_wiki) and so the path is test_wiki.
 
 ```
 collections:
