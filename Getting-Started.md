@@ -124,3 +124,4 @@ rake wikiupdate
 The above task should be present in the rake file
 
 Note: We could also do an ordering by just having a next pointer to the ID for both primary and secondary levels so that we only need to update 2 files at a maximum when we need to insert it.
+One disadvantage about using ordering and secondary order is that we have to update many pages if we need to insert one in the middle, deletion and appending is relatively easy. Pro is that you only have to update one file. A hack to avoiding updating many pages when editing is to have large intervals, like the primary_order of all pages would be 100,200,300,400,500,600 if we have 6 primary levels and now we can insert 99 pages in between. We can apply the same to secondary ordering.
