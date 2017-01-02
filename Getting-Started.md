@@ -100,4 +100,8 @@ Based on where your rake executable is please add it. If u use rvm , it should b
 
 The above works well on Linux machines, but was facing some difficulties with Mac OS.
 
-rake wikiupdate takes care of updating the repository by pull and then adding the files from pulled directory into the collections directory and adding the frontmatter yaml variables to the new files
+rake wikiupdate takes care of updating the repository by pulling the updated files from the submodule and then adding the files from pulled directory into the collections directory and adding the frontmatter yaml variables to the new files
+
+
+
+Note: We could also do an ordering by just having a next pointer to the ID for both primary and secondary levels so that we only need to update 2 files at a maximum when we need to insert it.
