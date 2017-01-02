@@ -1,5 +1,11 @@
 REQUIREMENTS:
 rvm(https://rvm.io/rvm/install), jekyll(https://jekyllrb.com/docs/installation/)
+Step 0:
+
+```
+git clone https://github.com/danielsampete/danielsampete.github.io
+```
+
 Step 1:
 ```
 git submodule add https://github.com/danielsamfdo/testwiki.wiki.git _test_wiki && git submodule init && git submodule update
