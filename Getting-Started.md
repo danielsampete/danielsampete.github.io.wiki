@@ -120,5 +120,6 @@ please run the following
 rake wikiupdate
 ```
 
+The above task should be present in the rake file
 
 Note: We could also do an ordering by just having a next pointer to the ID for both primary and secondary levels so that we only need to update 2 files at a maximum when we need to insert it.
