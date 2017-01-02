@@ -40,21 +40,20 @@ The above adds the front matter variables required.
 But please note that the following should be present in the markdown files
  
 For a single level You need to add header 1 and ordering is the primary ordering of the first levels of the hierarchy
-
-[\\comment]: # "title: Requisities"
-[\\comment]: # "ordering: 30"
-[\\comment]: # "header: 1"
-
+```
+[comment]: # "title: Requisities"
+[comment]: # "ordering: 30"
+[comment]: # "header: 1"
+```
 For the second level You need to add header 1 for giving the heading name to all the elements in the second level. Ordering is the primary ordering of the first levels of the hierarchy. Here name denotes the first level heading to give to the parent level if this is the first element in the second level, which can be determined based on secondary_ordering. If header is 0, then this is not the first element in the secondary level and the heading will be based on the title that you give.
 
-[\\comment]: # "title: CORE TESTING PAGE"
-[\\comment]: # "ordering: 6"
-[\\comment]: # "header: 1"
-[\\comment]: # "name: Testing Started" 
-[\\comment]: # "secondary_ordering: 1"
-
-
-Please remove \\ from [\\comment], i have written it as such since it would not show up  on a github page.
+```
+[comment]: # "title: CORE TESTING PAGE"
+[comment]: # "ordering: 6"
+[comment]: # "header: 1"
+[comment]: # "name: Testing Started" 
+[comment]: # "secondary_ordering: 1"
+```
 
 
 Step 6:
