@@ -8,6 +8,9 @@ Initial Configuration
 Add the following to _config.yml
 
 ```
+collections:
+  testwikicollection:
+    output: true
 defaults:
   - 
     scope:
