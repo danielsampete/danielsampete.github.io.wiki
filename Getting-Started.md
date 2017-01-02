@@ -1,5 +1,8 @@
 REQUIREMENTS:
+
 rvm(https://rvm.io/rvm/install), jekyll(https://jekyllrb.com/docs/installation/)
+
+
 Step 0:
 
 ```
@@ -7,14 +10,14 @@ git clone https://github.com/danielsampete/danielsampete.github.io
 cd danielsampete.github.io
 ```
 
-Step 1:
+Step 1:Add the repository you want as a submodule and name the submodule repo with an underscore (eg. _xyz instead of _test_wiki in the following command)
 ```
 git submodule add https://github.com/danielsamfdo/testwiki.wiki.git _test_wiki && git submodule init && git submodule update
 ```
 
 Step 2:
 Initial Configuration
-Add the following to _config.yml
+Add the following to _config.yml. You need to add all the markdown files from your github wiki as a collection. So initially we need to create a directory that is specific to that collection of documents you want to display in your website
 
 ```
 collections:
@@ -30,31 +33,35 @@ defaults:
 ```
 
 Step 3:
+We need to make a directory which is preceeded with an underscore and contains the collection name 
+```
+For eg
 make a directory _testwikicollection
-
+```
 Step 4:
 In the File RakeFile, update it accordingly 
 SOURCE = "_test_wiki" 
 DESTINATION = "_testwikicollection"
 
 Step 5:
-Run
+Run the following command. This rake task generates the front matter variables that is required for every md file and generates new files in the new directory you had created(eg. _testwikicollection). You can find the rake task in the file named Rakefile
 
 ```
 rake add_front_matter
 ```
 
-The above adds the front matter variables required.
-
 But please note that the following should be present in the markdown files
- 
 For a single level You need to add header 1 and ordering is the primary ordering of the first levels of the hierarchy
+
 ```
 [comment]: # "title: Requisities"
 [comment]: # "ordering: 30"
 [comment]: # "header: 1"
 ```
-For the second level You need to add header 1 for giving the heading name to all the elements in the second level. Ordering is the primary ordering of the first levels of the hierarchy. Here name denotes the first level heading to give to the parent level if this is the first element in the second level, which can be determined based on secondary_ordering. If header is 0, then this is not the first element in the secondary level and the heading will be based on the title that you give.
+
+For the second level You need to add header 1 for giving the heading name to all the elements in the second level and add this as a comment to your first element of the second level. Ordering is the primary ordering of the first levels of the hierarchy. 
+
+Here name denotes the first level heading to give to the parent level if this is the first element in the second level, which can be determined based on secondary_ordering. If header is 0, then this is not the first element in the secondary level and the heading will be based on the title that you give.
 
 ```
 [comment]: # "title: CORE TESTING PAGE"
@@ -66,7 +73,7 @@ For the second level You need to add header 1 for giving the heading name to all
 
 
 Step 6:
-Check the following in the file _layouts/documentation.html
+Check the following in the file _layouts/documentation.html. You need to add your collection name here instead of site.testwikicollection, add site.yourcollectionname as specified in the _config
 
 ```
 {% assign items_grouped = site.testwikicollection | sort: 'primary_order' | group_by: 'primary_order' %}
