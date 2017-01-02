@@ -8,6 +8,7 @@ Step 0:
 ```
 git clone https://github.com/danielsampete/danielsampete.github.io
 cd danielsampete.github.io
+bundle install
 ```
 
 Step 1:Add the repository you want as a submodule and name the submodule repo with an underscore (eg. _xyz instead of _test_wiki in the following command)
