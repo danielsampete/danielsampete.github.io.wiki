@@ -1,0 +1,56 @@
+Github view for GNS wiki pages and Mkdocs Similar
+Github view for GNS wiki pages and Jekyll were not quite similar for fenced codeblock, u have to enforce a newline before a fenced codeblock(```) for it to appear in the same view as github
+
+Mkdocs
+relatively less popular to jekyll
+
+Jekyll
+Clean Seperation
+Highly used and popular
+
+The front matter must be the first thing in the markdown files that we might need to process and would be similar to the following snippet. It can have a valid YAML set between triple-dashed lines so that jekyll can process them
+
+```
+---
+---
+TBD
+```
+
+For example of a file that has an empty set of triple dashed lines in a wiki page: https://s30.postimg.org/gpbuzbds1/ttest.png
+
+
+For specifying a default layout, we can add it as a jekyll collection and specify the default layout as such
+```
+git clone https://github.com/mobilityFirst/GNS.wiki.git _gns_wiki
+mkdir _gns_wiki_collection
+cp -r _gns_wiki/ _gns_wiki_collection
+```
+
+We need to add two lines of three dashes to specify that it should be processed by jekyll. We could then specify the default title as in the following snippet. Then we need to specify the default layout the collection would take on 
+```
+defaults:
+  - scope:
+      path: ""
+      type: gns_wiki_collection
+    values:
+      layout: docs
+      title: Documentation
+```
+The title corresponds to the entry that comes at the top of the browser near the fav icon.
+```
+<title>Documentation</title>
+```
+
+If we want to customize what title for eachfile, then our script needs to add the title inside the front matter variable.
+
+
+Adding a new entry would require that we pull new changes
+Run a script to add front matter variables.
+
+1) cd sidebar_gen
+
+2) update the sidebar.txt with your requirements
+
+3) python sidebar_gen.py
+
+Then we need to build the static site and then publish it to github pages or our webserver
