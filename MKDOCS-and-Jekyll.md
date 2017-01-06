@@ -6,7 +6,7 @@ Mkdocs is relatively less popular to jekyll (ref: https://www.staticgen.com/) an
 
 Jekyll has Seperation for files other than md and is highly used and popular
 
-The front matter must be the first thing in the markdown files that we might need to process and would be similar to the following snippet. It can have a valid YAML set between triple-dashed lines so that jekyll can process them
+The front matter must be the first thing in the markdown files that need to be processed by Jekyll and would be similar to the following snippet. It can have a valid YAML set between triple-dashed lines so that jekyll can process them
 
 ```
 ---
