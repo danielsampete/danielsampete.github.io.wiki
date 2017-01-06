@@ -16,7 +16,10 @@ The front matter must be the first thing in the markdown files that we might nee
 TBD
 ```
 
-For example of a file that has an empty set of triple dashed lines in a wiki page: https://s30.postimg.org/gpbuzbds1/ttest.png
+For example of a file that has an empty set of triple dashed lines in a wiki page: 
+![alt text](https://s30.postimg.org/gpbuzbds1/ttest.png "Triple dashed lines")
+
+
 
 
 For specifying a default layout, we can add it as a jekyll collection and specify the default layout as such
