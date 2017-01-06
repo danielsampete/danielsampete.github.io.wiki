@@ -1,12 +1,10 @@
 Github view for GNS wiki pages and Mkdocs Similar
+
 Github view for GNS wiki pages and Jekyll were not quite similar for fenced codeblock, u have to enforce a newline before a fenced codeblock(```) for it to appear in the same view as github
 
-Mkdocs
-relatively less popular to jekyll
+Mkdocs is relatively less popular to jekyll
 
-Jekyll
-Clean Seperation
-Highly used and popular
+Jekyll has Seperation for files other than md and is highly used and popular
 
 The front matter must be the first thing in the markdown files that we might need to process and would be similar to the following snippet. It can have a valid YAML set between triple-dashed lines so that jekyll can process them
 
