@@ -1,8 +1,8 @@
-Github view for GNS wiki pages and Mkdocs Similar
+Github view for GNS wiki pages and Mkdocs are similar
 
-Github view for GNS wiki pages and Jekyll were not quite similar for fenced codeblock, u have to enforce a newline before a fenced codeblock(```) for it to appear in the same view as github
+Github view for GNS wiki pages and Jekyll were not quite similar for fenced codeblock, u have to enforce a newline before a fenced codeblock(```) for it to appear in the same preview as github. I checked out the other markdown processors provided by jekyll: redcarpet and rdiscount. But they were unable to give the same preview as well. So we can use the kramdown convertor with the Github Flavoured Markdown to process it, but 
 
-Mkdocs is relatively less popular to jekyll
+Mkdocs is relatively less popular to jekyll (ref: https://www.staticgen.com/)
 
 Jekyll has Seperation for files other than md and is highly used and popular
 
