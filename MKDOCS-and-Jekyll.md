@@ -2,9 +2,10 @@ Github view for GNS wiki pages and Mkdocs are similar
 
 Github view for GNS wiki pages and Jekyll were not quite similar for fenced codeblock, u have to enforce a newline before a fenced codeblock(```) for it to appear in the same preview as github. I checked out the other markdown processors provided by jekyll: redcarpet and rdiscount. But they were unable to give the same preview as well. So we can use the kramdown convertor with the Github Flavoured Markdown to process it. The differences in the preview were also found in the tasks list and the emojis which we probably wont be using. Examples of github preview https://github.com/danielsamfdo/testwiki/wiki/Test-wiki and example of same page using jekyll kramdown with GFM is in http://danielsamfdodocs.esy.es/gns_wiki_collection/test_wiki.html . For the mkdocs as well, the result were similar and they generated the same kind of html code. Autolinking of urls ie if you just type www.google.com does not get converted to an anchor tag as in github.
 
-Mkdocs is relatively less popular to jekyll (ref: https://www.staticgen.com/) and does not provide a clean seperation for files other than md files as they(mkdocs) are targeted specifically towards documentation.
+Mkdocs is relatively less popular to jekyll (ref: https://www.staticgen.com/) and does not provide a clean seperation for files other than md files as they(mkdocs) are targeted specifically towards documentation and there was no reference for having multiple layouts. To provide the view of a complete website including documentation we would be working on a single layout and writing code that distinguishes between documentation pages and other pages. 
 
-Jekyll has Seperation for files other than md and is highly used and popular
+
+Jekyll has multiple layouts that each page which can be seperated using front matter variables. Seperation for files other than md is also present and Jekyll is highly used and popular
 
 The front matter must be the first thing in the markdown files that need to be processed by Jekyll and would be similar to the following snippet. It can have a valid YAML set between triple-dashed lines so that jekyll can process them
 
