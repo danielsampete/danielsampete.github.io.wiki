@@ -5,7 +5,7 @@ Github view for GNS wiki pages and Jekyll were not quite similar for fenced code
 Mkdocs is relatively less popular to jekyll (ref: https://www.staticgen.com/) and does not provide a clean seperation for files other than md files as they(mkdocs) are targeted specifically towards documentation and there was no reference for having multiple layouts. To provide the view of a complete website including documentation we would be working on a single layout and writing code that distinguishes between documentation pages and other pages. 
 
 
-Jekyll has multiple layouts that each page which can be seperated using front matter variables. Seperation for files other than md is also present and Jekyll is highly used and popular
+Jekyll has multiple layouts that each page can take on, and they can be specified using front matter variables. Seperation for files other than md is also present and Jekyll is highly used and popular
 
 The front matter must be the first thing in the markdown files that need to be processed by Jekyll and would be similar to the following snippet. It can have a valid YAML set between triple-dashed lines so that jekyll can process them
 
