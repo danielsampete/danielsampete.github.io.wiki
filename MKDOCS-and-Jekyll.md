@@ -27,7 +27,7 @@ mkdir _gns_wiki_collection
 cp -r _gns_wiki/ _gns_wiki_collection
 ```
 
-We need to add two lines of three dashes to specify that it should be processed by jekyll. We could then specify the default title as in the following snippet. Then we need to specify the default layout the collection would take on 
+We need to add two lines of three dashes for the markdown files to specify that it should be processed by jekyll. We could then specify the default title as in the following snippet. Then we need to specify the default layout the collection would take on in a _config file.
 ```
 defaults:
   - scope:
